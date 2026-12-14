@@ -9,120 +9,635 @@
 </head>
 <body>
     <div>
-        <h1>Which Sword are You?</h1>
-        <button>Start Quiz</button>
-        <div id="question-container" style="display: none;">
-            <div id="question1-container">
-                <p id="question1">
-                    You find yourself in duel with a skilled opponent. What is your preferred fighting style?
-                </p>
-                <ol>
-                    <li>
-                        <button id="option1" class="option-button">
-                            <p>
-                                Aggressive and relentless, I charge at my opponent with all my might.
-                            </p>
-                        </button>
-                    </li>
-                    <li>
-                        <button id="option2" class="option-button">
-                            <p>
-                                I prefer to wait for the right moment, striking with precision and patience.
-                            </p>
-                        </button>
-                    </li>
-                    <li>
-                        <button id="option3" class="option-button">
-                            <p>
-                                I rely on my agility and speed, dodging attacks and countering swiftly.
-                            </p>
-                        </button>
-                    </li>
-                    <li>
-                        <button id="option4" class="option-button">
-                            <p>
-                                I use a mix of strategy and adaptability, adjusting my approach based on the situation.
-                            </p>
-                        </button>
-                    </li>
-                </ol>
+        <header>
+            <h1>Which Sword are You? QUIZ</h1>
+        </header>
+        <br>
+        <br>
+        <br>
+        <br>
+        <nav>
+            <button class="darkMode" onclick="darkModeToggle()">Dark Mode</button>
+            <a href="journal.html">Weekly_Journal</a>
+            <a href="ai-log.html">AI_Engineering_Log</a>
+            <a href="index.html">Homepage</a>
+            <a href="about.html">About_Me</a>
+            <a href="projects.html">Projects</a>
+        </nav>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1>Please note: This quiz is based more on your thought process and decision making than your physical prowess😅</h1>
+        <br>
+        <button class="oldenButton">Activate Olden Tongue?</button>
+        <button id="startButton" class="quizButton">Start Quiz</button>
+        <div class="question-container" style="display: none;">
+            <div class="question-content" id="question1-container">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 1 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question1">
+                                    You find yourself in a duel with a skilled opponent. What is your chosen fighting style?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button id="A" class="option-button">
+                                    <p>
+                                        Aggressive and relentless, I charge at my opponent with all my might.
+                                    </p>
+                                </button>
+                                <button id="B" class="option-button">
+                                    <p>
+                                        I prefer to wait for the right moment, striking with precision and patience.
+                                    </p>
+                                </button>
+                                <button id="C" class="option-button">
+                                    <p>
+                                        I rely on my agility and speed, dodging attacks and countering swiftly.
+                                    </p>
+                                </button>
+                                <button id="D" class="option-button">
+                                    <p>
+                                        I use a mix of strategy and adaptability, adjusting my approach based on the situation.
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="next1">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question2-container" style="display: none;">
-                <p id="question2">
-                    Your opponent has disarmed you and is about to strike. What do you do?
-                </p>
-                <ol>
-                    <li>
-                        <button id="option1" class="option-button">
-                            <p>
-                                I attempt to disarm my opponent in return, using my skills to turn the tables.
-                            </p>
-                        </button>
-                    </li>
-                    <li>
-                        <button id="option2" class="option-button">
-                            <p>
-                                I try to dodge and evade, looking for an opening to counterattack.
-                            </p>
-                        </button>
-                    </li>
-                    <li>
-                        <button id="option3" class="option-button">
-                            <p>
-                                I surrender and accept defeat, knowing that sometimes it's better to live and fight another day.
-                            </p>
-                        </button>
-                    </li>
-                    <li>
-                        <button id="option4" class="option-button">
-                            <p>
-                                I use my environment to my advantage, finding a way to escape or gain the upper hand.
-                            </p>
-                        </button>
-                    </li>
-                </ol>
+            <div class="question-content" id="question2-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 2 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question2">
+                                    Your opponent has disarmed you and is about to strike. What do you do?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button id="AC" class="option-button">
+                                    <p>
+                                        I attempt to disarm my opponent in return, using my strength and power to turn the tables.
+                                    </p>
+                                </button>
+                                <button id="BC" class="option-button">
+                                    <p>
+                                        I try to dodge and evade, looking for an opening to counterattack.
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="BD" class="option-button">
+                                    <p>
+                                        I surrender and accept defeat, knowing that sometimes it's better to live and fight another day.
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="AD" class="option-button">
+                                    <p>
+                                        I use my environment to my advantage, finding a way to escape or gain the upper hand.
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back1">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next2">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question3-container" style="display: none;">
-                <p id="question3">
-                    
-                </p>
+            <div class="question-content" id="question3-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 3 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question3">
+                                    Which of these vegetables is your favorite in terms of design?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        Zucchini
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        Daikon
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        Asparagus
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        Cauliflower
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back2">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next3">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question4-container" style="display: none;">
-                <p id="question4">
-
-                </p>
+            <div class="question-content" id="question4-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 4 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question4">
+                                    What is your preffered terrain for physical activity?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        Sand
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        Turf
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        Concrete
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        Dirt
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back3">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next4">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question5-container" style="display: none;">
-                <p id="question5">
-
-                </p>
+            <div class="question-content" id="question5-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 5 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question5">
+                                    What's your favorite set of colors?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        Primary colors (Red, Blue, Yellow)
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        Secondary colors (Green, Orange, Purple)
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        Tertiary colors (Red-Orange, Yellow-Green, Blue-Purple, etc.)
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        Grayscale (Black, White, Gray) 
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back4">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next5">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question6-container" style="display: none;">
-                <p id="question6">
-
-                </p>
+            <div class="question-content" id="question6-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 6 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question6">
+                                    In a fight to the death against an exact copy of yourself, how would you win?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        I go with the flow and adapt to my clone's fighting style, using my own strengths to counter my own weaknesses.
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        I wouldn't fight my clone, as I would recognize that they are a part of me and not an enemy to be defeated, but a part of me to be accepted.
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        I would rush my clone and overwhelm them with my sheer force of willpower and determination.
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        I would use my knowledge of my own fighting style to anticipate their moves and counter them effectively.
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back5">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next6">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question7-container" style="display: none;">
-                <p id="question7">
-
-                </p>
+            <div class="question-content" id="question7-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 7 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question7">
+                                    Which U.S. state is more forgettable?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        Wisconsin
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        Colorado
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        Rhode Island
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        South Dakota
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back6">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next7">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question8-container" style="display: none;">
-                <p id="question8">
-
-                </p>
+            <div class="question-content" id="question8-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 8 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question8">
+                                    What is your favorite chess piece?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        The Pawn
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        The Knight
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        The Bishop
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        The Rook
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                       The Queen
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        The King
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        Evolved Pawn
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="">
+                                    <p>
+                                        The Chess Board
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back7">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next8">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question9-container" style="display: none;">
-                <p id="question9">
-
-                </p>
+            <div class="question-content" id="question9-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 9 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question9">
+                                    Preferred beverage to wake up with in the morning?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        Hot Tea
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        Coffee
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        Juice(of any kind)
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        Milk
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back8">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="next-button" id="next9">
+                                    <h2>
+                                        <b>>></b>
+                                    </h2>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-            <div id="question10-container" style="display: none;">
-                <p id="question10">
-
-                </p>
+            <div class="question-content" id="question10-container" style="display: none;">
+                <table class="question-layout">
+                    <thead>
+                        <tr>
+                            <td>
+                                <h1 class="questionTracker">
+                                    Question 10 of 10
+                                </h1>
+                            </td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <h2 id="question10">
+                                    What is the best way to dilly dally during the day?
+                                </h2>
+                            </td>
+                            <td class="option-container">
+                                <button onclick="addToList()" id="A" class="option-button">
+                                    <p>
+                                        Frolicking in the flowers enjoying nature
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="B" class="option-button">
+                                    <p>
+                                        Taking a nap in the sun
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="C" class="option-button">
+                                    <p>
+                                        Reading a good book in a comfy chair
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="D" class="option-button">
+                                    <p>
+                                        Watching the clouds and imagining shapes in the sky
+                                    </p>
+                                </button>
+                                <button onclick="addToList()" id="AC" class="option-button">
+                                    <p>
+                                        Playing a game of chess with a friend
+                                    </p>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <button class="next-button" id="back9">
+                                    <h2>
+                                        <b><<</b>
+                                    </h2>
+                                </button>
+                                <button class="submit-button">
+                                    <a href="quiz-results.html">See Results</a>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
+            <div id="resultContainer" style="display: none;">
+                <h1>Your Result:</h1>
+                <p id="results"></p>
         </div>
+        <p id="date"></p>
     </div>
 </body>
 </html>
