@@ -291,6 +291,7 @@ td {
     width: 50%;
     border:solid rgb(147, 112, 216);
     border-radius: 5%;
+    align-items: center;
 }
 
 #aboutMe {

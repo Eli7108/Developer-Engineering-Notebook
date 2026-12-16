@@ -161,227 +161,112 @@ document.addEventListener("DOMContentLoaded", function() {
         document.getElementById('question9-container').style.display = 'block';
         document.getElementById('question10-container').style.display = 'none';
     });
+
+    var Aggressive = [];
+    var Precise = [];
+    var Agile = [];
+    var Strategic = [];
+    var answerList = [];
+
+    function addToList(value) {
+        if (value === "A") {
+            Aggressive.push(value);
+            answerList.push(value);
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "B") {
+            Precise.push(value);
+            answerList.push(value);
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "C") {
+            Agile.push(value);
+            answerList.push(value);
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "D") {
+            Strategic.push(value);
+            answerList.push(value);
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "AB") {
+            Aggressive.push("A");
+            Precise.push("B");
+            answerList.push("AB");
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "AC") {
+            Aggressive.push("A");
+            Agile.push("C");
+            answerList.push("AC");
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "AD") {
+            Aggressive.push("A");
+            Strategic.push("D");
+            answerList.push("AD");
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "BC") {
+            Precise.push("B");
+            Agile.push("C");
+            answerList.push("BC");
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "BD") {
+            Precise.push("B");
+            Strategic.push("D");
+            answerList.push("BD");
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        } else if (value === "CD") {
+            Agile.push("C");
+            Strategic.push("D");
+            answerList.push("CD");
+            console.log("Aggressive:", Aggressive.length);
+            console.log("Precise:", Precise.length);
+            console.log("Agile:", Agile.length);
+            console.log("Strategic:", Strategic.length);
+        }
+        console.log("Answer List:", answerList);
+
+        //quiz conditionals
+        if (answerList.length === 10) {
+            if (Aggressive.length > Precise.length && Aggressive.length > Agile.length && Aggressive.length > Strategic.length) {
+                console.log("Sword1");
+            }
+            else if (Precise.length > Aggressive.length && Precise.length > Agile.length && Precise.length > Strategic.length) {
+                console.log("Sword2");
+            }
+            else if (Agile.length > Aggressive.length && Agile.length > Precise.length && Agile.length > Strategic.length) {
+                console.log("Sword3");
+                
+            }
+            else if (Strategic.length > Aggressive.length && Strategic.length > Precise.length && Strategic.length > Agile.length) {
+                console.log("Sword4");
+                
+            }   
+        }
+    };
 });
-
-var Aggressive = [];
-var Precise = [];
-var Agile = [];
-var Strategic = [];
-var answerList = [];
-
-function addToList(value) {
-    
-    if (value === "A") {
-        Aggressive.push(value);
-        answerList.push(value);
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "B") {
-        Precise.push(value);
-        answerList.push(value);
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "C") {
-        Agile.push(value);
-        answerList.push(value);
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "D") {
-        Strategic.push(value);
-        answerList.push(value);
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "AB") {
-        Aggressive.push("A");
-        Precise.push("B");
-        answerList.push("AB");
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "AC") {
-        Aggressive.push("A");
-        Agile.push("C");
-        answerList.push("AC");
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "AD") {
-        Aggressive.push("A");
-        Strategic.push("D");
-        answerList.push("AD");
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "BC") {
-        Precise.push("B");
-        Agile.push("C");
-        answerList.push("BC");
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "BD") {
-        Precise.push("B");
-        Strategic.push("D");
-        answerList.push("BD");
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    } else if (value === "CD") {
-        Agile.push("C");
-        Strategic.push("D");
-        answerList.push("CD");
-        console.log("Aggressive:", Aggressive.length);
-        console.log("Precise:", Precise.length);
-        console.log("Agile:", Agile.length);
-        console.log("Strategic:", Strategic.length);
-    }
-    console.log("Answer List:", answerList);
-
-    const swordName = document.getElementById('swordName');
-
-    //quiz conditionals
-    if (Aggressive.length == 10) {
-        console.log("Sword1");
-        swordName.textContent = "Sword1";
-    }
-    else if (Aggressive.length < 10 && Aggressive.length >= 7) {
-        if (Precise.length < 4 && Precise.length >= 2) {
-            console.log("Sword2");
-            swordName.textContent = "Sword2";
-        }
-        else if (Agile.length < 4 && Agile.length >= 2) {
-            console.log("Sword3");
-            swordName.textContent = "Sword3";
-        }
-        else if (Strategic.length < 4 && Strategic.length >= 2) {
-            console.log("Sword4");
-            swordName.textContent = "Sword4";
-        }
-    }
-    else if (Aggressive.length < 7 && Aggressive.length >= 4) {
-        if (Precise.length < 7 && Precise.length >= 3) {
-            console.log("Sword5");
-            swordName.textContent = "Sword5";
-        }
-        else if (Agile.length < 7 && Agile.length >= 3) {
-            console.log("Sword6");
-            swordName.textContent = "Sword6";
-        }
-        else if (Strategic.length < 7 && Strategic.length >= 3) {
-            console.log("Sword7");
-            swordName.textContent = "Sword7";
-        }
-    }
-    else if (Precise.length == 10) {
-        console.log("Sword8");
-        swordName.textContent = "Sword8";
-    }
-    else if (Precise.length < 10 && Precise.length >= 7) {
-        if (Aggressive.length < 4 && Aggressive.length >= 2) {
-            console.log("Sword9");
-            swordName.textContent = "Sword9";
-        }
-        else if (Agile.length < 4 && Agile.length >= 2) {
-            console.log("Sword10");
-            swordName.textContent = "Sword10";
-        }
-        else if (Strategic.length < 4 && Strategic.length >= 2) {
-            console.log("Sword11");
-            swordName.textContent = "Sword11";
-        }
-    }
-    else if (Precise.length < 7 && Precise.length >= 4) {
-        if (Aggressive.length < 7 && Aggressive.length >= 3) {
-            console.log("Sword12");
-            swordName.textContent = "Sword12";
-        }
-        else if (Agile.length < 7 && Agile.length >= 3) {
-            console.log("Sword13");
-            swordName.textContent = "Sword13";
-        }
-        else if (Strategic.length < 7 && Strategic.length >= 3) {
-            console.log("Sword14");
-            swordName.textContent = "Sword14";
-        }
-    }
-    else if (Agile.length == 10) {
-        console.log("Sword15");
-        swordName.textContent = "Sword15";
-    }
-    else if (Agile.length < 10 && Agile.length >= 7) {
-        if (Precise.length < 4 && Precise.length >= 2) {
-            console.log("Sword16");
-            swordName.textContent = "Sword16";
-        }
-        else if (Aggressive.length < 4 && Aggressive.length >= 2) {
-            console.log("Sword17");
-            document.getElementById('swordName').textContent = "Sword17";
-        }
-        else if (Strategic.length < 4 && Strategic.length >= 2) {
-            console.log("Sword18");
-            document.getElementById('swordName').textContent = "Sword18";
-        }
-    }
-    else if (Agile.length < 7 && Agile.length >= 4) {
-        if (Precise.length < 7 && Precise.length >= 3) {
-            console.log("Sword19");
-            document.getElementById('swordName').textContent = "Sword19";
-        }
-        else if (Aggressive.length < 7 && Aggressive.length >= 3) {
-            console.log("Sword20");
-            document.getElementById('swordName').textContent = "Sword20";
-        }
-        else if (Strategic.length < 7 && Strategic.length >= 3) {
-            console.log("Sword21");
-            document.getElementById('swordName').textContent = "Sword21";
-        }
-    }
-    else if (Strategic.length == 10) {
-        console.log("Sword22");
-        document.getElementById('swordName').textContent = "Sword22";
-    }
-    else if (Strategic.length < 10 && Strategic.length >= 7) {
-        if (Precise.length < 4 && Precise.length >= 2) {
-            console.log("Sword23");
-            document.getElementById('swordName').textContent = "Sword23";
-        }
-        else if (Agile.length < 4 && Agile.length >= 2) {
-            console.log("Sword24");
-            document.getElementById('swordName').textContent = "Sword24";
-        }
-        else if (Aggressive.length < 4 && Aggressive.length >= 2) {
-            console.log("Sword25");
-            document.getElementById('swordName').textContent = "Sword25";
-        }
-    }
-    else if (Strategic.length < 7 && Strategic.length >= 4) {
-        if (Precise.length < 7 && Precise.length >= 3) {
-            console.log("Sword26");
-            document.getElementById('swordName').textContent = "Sword26";
-        }
-        else if (Agile.length < 7 && Agile.length >= 3) {
-            console.log("Sword27");
-            document.getElementById('swordName').textContent = "Sword27";
-        }
-        else if (Aggressive.length < 7 && Aggressive.length >= 3) {
-            console.log("Sword28");
-            document.getElementById('swordName').textContent = "Sword28";
-        }
-    }
-};
 
 function darkModeToggle() {
     var body = document.body;
